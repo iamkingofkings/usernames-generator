@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Professional Username ID Generator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h2>Create Your Unique ID</h2>
+
+    <div class="input-group">
+      <input type="text" id="first" placeholder="First Name" />
+    </div>
+    <div class="input-group">
+      <input type="text" id="last" placeholder="Last Name" />
+    </div>
+    <div class="input-group">
+      <input type="date" id="dob" />
+    </div>
+    <div class="input-group">
+      <input type="text" id="pet" placeholder="Pet Name" />
+    </div>
+    <div class="input-group">
+      <input type="number" id="number" placeholder="Optional Number" />
+    </div>
+
+    <button class="btn generate" onclick="generateUsername()">Generate Usernames</button>
+    <button id="copyBtn" class="btn copy">Copy First Username</button>
+
+    <div id="result"></div>
+    <div id="history" class="history"></div>
+  </div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
